@@ -1,13 +1,15 @@
 {
   "name": "pocket-rpc-health-check-tutorial",
   "version": "1.0.0",
-  "description": "A read-only Pocket RPC health check with configurable fallback and simulated tests",
+  "private": false,
+  "description": "A beginner-friendly, read-only Pocket RPC health check with timeout and fallback tests.",
   "type": "module",
-  "scripts": {
-    "start": "node src/index.mjs",
-    "test": "node --test"
-  },
   "engines": {
     "node": ">=20"
+  },
+  "scripts": {
+    "start": "node src/cli.js",
+    "test": "node --test",
+    "check:live": "node src/cli.js"
   }
 }
