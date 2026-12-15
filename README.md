@@ -76,6 +76,12 @@ Latest block: 0x...
 
 The block number changes as Ethereum produces blocks. If the primary endpoint fails and the backup answers, the program reports an error for the primary, then confirms that the Ethereum backup responded. A live check needs internet access and sends one read-only request to each endpoint it tries.
 
+### Successful live request through Pocket
+
+This captured request received an `eth_blockNumber` response from Pocket’s public Ethereum endpoint. The [timestamped transcript](evidence/live-check.txt) records the UTC capture time and result. This live request is separate from the simulated tests above.
+
+![Successful read-only eth_blockNumber request through Pocket public RPC](screenshots/pocket-live-check.png)
+
 ## Choose different endpoint URLs
 
 The defaults are `https://eth.api.pocket.network` and `https://ethereum-rpc.publicnode.com`. Pocket lists its public endpoints in the [Pocket public endpoint directory](https://api.pocket.network/). Its [Ethereum endpoint documentation](https://api.pocket.network/docs/eth.html) identifies Ethereum Mainnet and documents a free public endpoint. PublicNode lists its Ethereum JSON-RPC URL and a matching `eth_blockNumber` request on its [Ethereum RPC page](https://ethereum.publicnode.com/).

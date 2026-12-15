@@ -1,0 +1,10 @@
+Captured at UTC: 2026-12-15T05:30:00Z
+Endpoint: https://eth.api.pocket.network
+Method: eth_blockNumber
+Command: npm start
+
+Pocket RPC health check (read-only)
+OK  Pocket primary responded to eth_blockNumber
+Latest block: 0x1966590
+
+This is a successful read-only live response. The block number changes over time.
