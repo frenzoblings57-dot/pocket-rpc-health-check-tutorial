@@ -1,0 +1,13 @@
+{
+  "name": "pocket-rpc-health-check-tutorial",
+  "version": "1.0.0",
+  "description": "A read-only Pocket RPC health check with configurable fallback and simulated tests",
+  "type": "module",
+  "scripts": {
+    "start": "node src/index.mjs",
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

@@ -1,0 +1,5 @@
+Captured at UTC: 2026-12-15T04:55:36Z
+Pocket RPC health check: OK
+Endpoint: https://eth.api.pocket.network
+Ethereum chain ID: 0x1
+Latest block: 0x19664e3

@@ -1,0 +1,44 @@
+
+> pocket-rpc-health-check-tutorial@1.0.0 test
+> node --test
+
+TAP version 13
+# Subtest: returns chain ID and latest block from the first healthy endpoint
+ok 1 - returns chain ID and latest block from the first healthy endpoint
+  ---
+  duration_ms: 62.677031
+  type: 'test'
+  ...
+# Subtest: uses the backup when the primary returns an HTTP error
+ok 2 - uses the backup when the primary returns an HTTP error
+  ---
+  duration_ms: 1.671998
+  type: 'test'
+  ...
+# Subtest: uses the backup after a timeout-like network error
+ok 3 - uses the backup after a timeout-like network error
+  ---
+  duration_ms: 1.876063
+  type: 'test'
+  ...
+# Subtest: uses the backup when the primary returns malformed JSON-RPC data
+ok 4 - uses the backup when the primary returns malformed JSON-RPC data
+  ---
+  duration_ms: 3.788884
+  type: 'test'
+  ...
+# Subtest: fails with a clear aggregate error when every endpoint is down
+ok 5 - fails with a clear aggregate error when every endpoint is down
+  ---
+  duration_ms: 0.954117
+  type: 'test'
+  ...
+1..5
+# tests 5
+# suites 0
+# pass 5
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 196.82911
